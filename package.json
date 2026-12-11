@@ -17,16 +17,16 @@
   },
   "private": true,
   "dependencies": {
-    "@nx/devkit": "24.0.6"
+    "@nx/devkit": "24.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.8.0",
-    "@nx/eslint": "24.0.6",
-    "@nx/eslint-plugin": "24.0.6",
-    "@nx/jest": "24.0.6",
-    "@nx/js": "24.0.6",
-    "@nx/plugin": "24.0.6",
-    "@nx/workspace": "24.0.6",
+    "@nx/eslint": "24.1.0",
+    "@nx/eslint-plugin": "24.1.0",
+    "@nx/jest": "24.1.0",
+    "@nx/js": "24.1.0",
+    "@nx/plugin": "24.1.0",
+    "@nx/workspace": "24.1.0",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/git": "^11.0.1",
@@ -47,7 +47,7 @@
     "jest-environment-node": "^30.0.2",
     "jest-util": "^30.0.2",
     "jsonc-eslint-parser": "^2.1.0",
-    "nx": "24.0.6",
+    "nx": "24.1.0",
     "prettier": "~3.6.2",
     "semantic-release": "^25.0.3",
     "sonarqube-scanner": "^5.1.0",
