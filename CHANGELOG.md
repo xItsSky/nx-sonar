@@ -1,3 +1,9 @@
+## [24.0.1](https://github.com/xItsSky/nx-sonar/compare/v24.0.0...v24.0.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** bump the nx group with 8 updates ([#43](https://github.com/xItsSky/nx-sonar/issues/43)) ([d6a7198](https://github.com/xItsSky/nx-sonar/commit/d6a7198660d88073c75dc71c5d3d6fe5a44f1278))
+
 ## [24.0.0](https://github.com/xItsSky/nx-sonar/compare/v23.0.2...v24.0.0) (2026-11-16)
 
 ### ⚠ BREAKING CHANGES
